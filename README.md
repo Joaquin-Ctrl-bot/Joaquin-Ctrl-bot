@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hola, soy Joaquín Martí 👋
 
-<!--
-**Joaquin-Ctrl-bot/Joaquin-Ctrl-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de 1.º de **Sistemas Microinformáticos y Redes (SMX)** en el IES Serra Perenxisa (Torrent, Valencia).
+Me interesan las redes y la administración de sistemas, y busco prácticas en el sector tecnológico.
 
-Here are some ideas to get you started:
+## Lo que estoy aprendiendo
+- Windows: usuarios, grupos, permisos NTFS y PowerShell
+- Linux (Lubuntu): comandos de terminal
+- Redes: direccionamiento IP, modelos y protocolos, Cisco Packet Tracer
+- Virtualización con VirtualBox
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contacto
+📧 joaquinmartilopez89@gmail.com
